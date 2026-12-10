@@ -317,7 +317,7 @@ R/I/S/B/U/J, CSR, `li`/`la` 확장 명령이 포함되도록 예제별로 여러
 
 예제 1,2의 동작을 확인하고 동영상을 찍었습니다.
 
-동작 영상: https://youtu.be/XzZw3x0qDKU
+동작 영상: [https://youtu.be/XzZw3x0qDKU](https://youtu.be/ngZkyr8CGHU)
 
 ## 에러와 수정 내역
 
